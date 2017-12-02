@@ -17,8 +17,8 @@ maven依赖包
 创建配置文件
 
 SwaggerConfig
-
-@Configuration     //说明  相当于 <Beans></Beans>
+ //说明  相当于 <Beans></Beans>
+@Configuration    
 @EnableSwagger2
 public class  SwaggerConfig {
 
