@@ -23,9 +23,9 @@ application.properties
 配置数据库连接
 ****
 #jdbc
-spring.datasource.url=jdbc:mysql://localhost:3306/demo?useUnicode=true&characterEncoding=utf8&autoReconnect=true&useSSL=false
-spring.datasource.username=root
-spring.datasource.password=
+`spring.datasource.url=jdbc:mysql://localhost:3306/demo?useUnicode=true&characterEncoding=utf8&autoReconnect=true&useSSL=false`
+`spring.datasource.username=root`
+`spring.datasource.password=`
 
 #mybatis 配置mybatis
 
