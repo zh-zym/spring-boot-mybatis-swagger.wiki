@@ -15,13 +15,13 @@ maven依赖包
 			<version>2.7.0</version>
 		</dependency>
 创建配置文件
+//说明  相当于 <Beans></Beans>
 
-SwaggerConfig
- //说明  相当于 <Beans></Beans>
+SwaggerConfig.java
+ 
 @Configuration    
 @EnableSwagger2
 public class  SwaggerConfig {
-
     @Bean
     public Docket createRestApi() {
         Predicate<RequestHandler> predicate = new Predicate<RequestHandler>() {
