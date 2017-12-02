@@ -18,10 +18,13 @@ maven依赖包
 //说明  相当于 <Beans></Beans>
 
 SwaggerConfig.java
- 
+***
 @Configuration    
 @EnableSwagger2
 public class  SwaggerConfig {
+
+
+
     @Bean
     public Docket createRestApi() {
         Predicate<RequestHandler> predicate = new Predicate<RequestHandler>() {
@@ -58,6 +61,8 @@ public class  SwaggerConfig {
     }
 
 }
+***
+
 
 2.404问题解决方案
 
